@@ -1,3 +1,5 @@
+
+
 <div align="center">
   <h1>ReVanced Xposed</h1>
   <a href="https://discord.gg/QWUrAA2mKq"><img alt="Discord Server" src="https://img.shields.io/badge/Discord%20Server-5865F2.svg?logo=discord&logoColor=white"></a>
@@ -22,6 +24,7 @@
 ### Spotify
 - Unlock Spotify Premium
 - Sanitize sharing links
+- Fix third-party launcher widgets
 
 ## Supports
 [![Discord Server](https://img.shields.io/badge/Join-Discord-5865F2.svg?logo=discord)](https://discord.gg/QWUrAA2mKq)
@@ -30,4 +33,4 @@ or [Create an issue](https://github.com/chsbuffer/ReVancedXposed_Spotify/issues/
 ## ⭐ Credits
 
 [DexKit](https://luckypray.org/DexKit/en/): a high-performance dex runtime parsing library.  
-[ReVanced](https://revanced.app): Continuing the legacy of Vanced at [revanced.app](https://revanced.app)  
+[ReVanced](https://revanced.app): Continuing the legacy of Vanced at [revanced.app](https://revanced.app)
